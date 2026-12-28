@@ -41,4 +41,4 @@ My goal is to practise Python regularly, strengthen my coding fundamentals, and 
 Hasini Chintalapudi
 B.Sc. Computer Science Student
 
-*Learning, Practising, and Improving Every Day!* 🚀
+*Learning, Practising, and Improving Every Day!* 
